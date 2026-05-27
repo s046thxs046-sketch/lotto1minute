@@ -426,14 +426,13 @@
 
   .promo-note { font-size: 0.85rem; color: rgba(255,255,255,0.6); }
 
-  /* ปรับปรุงสไตล์โซนวิดีโอ (Video Section) */
+  /* Video Section */
   .video-section {
     background: linear-gradient(135deg, #1a003a 0%, #2d0060 50%, #1a003a 100%);
     padding: 80px 24px;
   }
-  /* ค้นหาโค้ดเดิมแล้วเปลี่ยนให้เป็นค่าตามนี้ */
   .video-container {
-    max-width: 400px; /* ลดความกว้างสูงสุดลงเพื่อให้พอดีกับแนวตั้ง ไม่ใหญ่ล้นจอ */
+    max-width: 400px; 
     margin: 0 auto;
     position: relative;
     border-radius: 24px;
@@ -444,7 +443,7 @@
   }
   .video-wrapper {
     position: relative;
-    padding-bottom: 177.78%; /* เปลี่ยนจาก 56.25% เป็น 177.78% เพื่อล็อกอัตราส่วนแนวตั้ง 9:16 */
+    padding-bottom: 177.78%;
     height: 0;
     border-radius: 20px;
     overflow: hidden;
@@ -711,6 +710,23 @@
   </div>
 </section>
 
+    
+<!-- ===== VIDEO ===== -->
+  <section class="video-section">
+  <div class="section-title"><span>แนะนำวิธีเล่น & บรรยากาศ</span></div>
+  <div class="divider"></div>
+  <p class="section-subtitle">ชมคลิปรีวิว เล่นง่าย จ่ายจริง จบใน 1 นาที</p>
+  
+  <div class="video-container">
+    <div class="video-wrapper">
+      <video controls preload="auto" playsinline poster="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80">
+        <source src="my-video.mp4" type="video/mp4">
+        เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ กรุณาอัปเดตเบราว์เซอร์
+      </video>
+    </div>
+  </div>
+</section>
+
 <!-- ===== ODDS ===== -->
 <section class="odds-section">
   <div class="section reveal">
@@ -859,23 +875,6 @@
       <li>สามารถถอนเงินได้สูงสุดตามข้อกำหนดที่กำหนดไว้ในแต่ละโปรโมชั่น</li>
       <li>ช่วยทีมงานดำเนินการจัดกิจกรรมและรับสิทธิพิเศษเพิ่มเติมจากทางเว็บ</li>
     </ul>
-  </div>
-</section>
-
-  
-<!-- ===== VIDEO ===== -->
-  <section class="video-section">
-  <div class="section-title"><span>แนะนำวิธีเล่น & บรรยากาศ</span></div>
-  <div class="divider"></div>
-  <p class="section-subtitle">ชมคลิปรีวิว เล่นง่าย จ่ายจริง จบใน 1 นาที</p>
-  
-  <div class="video-container">
-    <div class="video-wrapper">
-      <video controls preload="auto" playsinline poster="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80">
-        <source src="my-video.mp4" type="video/mp4">
-        เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ กรุณาอัปเดตเบราว์เซอร์
-      </video>
-    </div>
   </div>
 </section>
 
